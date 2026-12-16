@@ -1,0 +1,6 @@
+{
+  "name": "DBN Media - Cricket Scoring & Broadcast Panel",
+  "description": "Live cricket tournament management, ball-by-ball scoring console, and vMix/OBS broadcast overlay platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
